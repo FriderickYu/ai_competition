@@ -1,0 +1,9 @@
+cos:
+  accessKey: "O5RRBHWH1K8AWRZOB7K9"
+  secretKey: "oaQVERJwvBqFzxLGeftSnWXm50Dm0mGGropVUu1x"
+  serviceEndpoint: "cos.wx-tst.cos.tg.unicom.local"
+  region: "wx-tst"
+  account: "823077107411"
+  useHttps: false
+  bucket: "ai-nanjing"
+  keyPrefix: "ai-competition/"
